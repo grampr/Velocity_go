@@ -1,0 +1,49 @@
+{
+  "plugin_dir": "plugins",
+  "listeners": [
+    {
+      "bind": ":25577",
+      "backend": "lobby"
+    }
+  ],
+  "backends": [
+    {
+      "name": "lobby",
+      "address": "127.0.0.1:25565"
+    }
+  ],
+  "bridge": {
+    "command": "java",
+    "args": [
+      "-jar",
+      "plugin-host/dist/plugin-host.jar"
+    ]
+  },
+  "runtime": {
+    "connection_workers": 64,
+    "event_queue_size": 4096,
+    "event_workers": 2,
+    "backend_preconnect": 0,
+    "backend_dial_timeout_ms": 2000,
+    "brand_override": "",
+    "forwarding_mode": "modern",
+    "forwarding_profile_timeout_ms": 5000,
+    "forwarding_secret": "velocity-go-dev-secret",
+    "enable_proxy_commands": true,
+    "debug_clientbound_packet_log": false,
+    "debug_clientbound_packet_limit": 200
+  },
+  "status": {
+    "version_name": "velocity-go",
+    "protocol": 769,
+    "motd": "A Velocity-Go Proxy",
+    "max_players": 100,
+    "online_players": 0
+  },
+  "routes": [
+    {
+      "backend": "lobby",
+      "host_equals": "play.example.com"
+    }
+  ]
+}

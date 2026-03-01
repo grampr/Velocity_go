@@ -1,0 +1,7 @@
+{
+  "id": "compat-sample",
+  "name": "CompatSample",
+  "version": "0.1.0",
+  "main": "dev.mesuke.compatplugin.CompatSamplePlugin",
+  "description": "Sample plugin using com.velocitypowered.api compatible stubs"
+}

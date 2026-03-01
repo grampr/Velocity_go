@@ -1,0 +1,30 @@
+.DS_Store
+
+# Go build/test artifacts
+/govelocity
+/govelocity.exe
+/gocover.out
+
+# Generated distribution output
+/dist/
+/dist/windows/velocity-go-windows.zip
+/dist/windows/velocity-go-windows/govelocity.exe
+
+# Local runtime data / downloaded servers
+/papermc/
+/minecraft-server/
+
+# Local plugin runtime assets
+/plugins/
+/plugins-data/
+/plugins-libs/
+
+# Root-level helper jars downloaded during experiments
+/*.jar
+
+# Plugin host build outputs
+/plugin-host/build/
+/plugin-host/dist/
+/plugin-host/plugins/
+/plugin-host/examples/*/dist/
+/plugin-host/examples/*/build/

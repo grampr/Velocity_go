@@ -1,0 +1,7 @@
+{
+  "id": "sample-velocity-like-plugin",
+  "name": "SampleVelocityLikePlugin",
+  "version": "0.1.0",
+  "main": "dev.mesuke.sampleplugin.SampleVelocityLikePlugin",
+  "description": "Sample plugin using VelocityPluginLike facade"
+}
